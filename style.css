@@ -1,0 +1,24 @@
+/* Baby Blue Theme */
+.navbar.custom-nav {
+  background-color: #89CFF0 !important;
+}
+.navbar.custom-nav .navbar-brand,
+.navbar.custom-nav .nav-link,
+.navbar.custom-nav .btn {
+  color: #fff !important;
+}
+
+/* زرار */
+.btn-primary {
+  background-color: #89CFF0;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #5dade2;
+}
+
+/* عناوين */
+h3, h4, .clinic-name {
+  color: #0077b6;
+  font-weight: bold;
+}
